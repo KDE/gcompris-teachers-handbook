@@ -280,7 +280,7 @@ for example 'xx.yy.zz'
     </sect2>
     <sect2 id="create-several-pupils-using-csv-strings-export-pupils-in-a-file">
       <title
->CSV dizileri kullanarak birden fazla öğrenci oluştur/bir dosyaya dışa aktar</title>
+>CSV dizgeleri kullanarak birden fazla öğrenci oluştur/bir dosyaya dışa aktar</title>
       <para
 >Bir CSV dosyası kullanarak doğrudan öğrenci listesi içe aktarabilirsiniz. <mediaobject>
           <imageobject>
