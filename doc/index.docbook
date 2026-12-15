@@ -46,12 +46,12 @@
 Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
-<date>2026-03-11</date>
+<date>2027-02-18</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
-<releaseinfo>26.1</releaseinfo>
+<releaseinfo>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -100,6 +100,7 @@ GCompris is a multi-activity educational software. This documentation is for the
       <listitem><para>Connect devices page.</para></listitem>
       <listitem><para>Follow activities results page.</para></listitem>
       <listitem><para>Manage datasets page.</para></listitem>
+      <listitem><para>Create sequences of activities page.</para></listitem>
       <listitem><para>Display results as charts page.</para></listitem>
       <listitem><para>Settings page.</para></listitem>
     </itemizedlist>
@@ -478,7 +479,7 @@ GCompris is a multi-activity educational software. This documentation is for the
       classes</quote> or <quote>Falling words</quote> for example).
       You can find the list of supported activities (which can send data or have a
       dataset editor) on this page of our development wiki:
-      <ulink  url="https://invent.kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-activities"/>
+      <ulink url="https://invent.kde.org/education/gcompris/-/wikis/Teacher-administration-tool#supported-activities"/>
     </para>
     <para>
       Here is an example for the <quote>Binary bulbs</quote> activity. The
@@ -545,6 +546,56 @@ GCompris is a multi-activity educational software. This documentation is for the
           <phrase>The preview of the 'Multiple choice questions' activity on the pupil device.</phrase>
         </textobject>
       </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
+  <sect1 id="sequence-view">
+    <title>Sequences</title>
+    <para>
+      The Sequences page allows to create sequences of activities with specific datasets and send them to the devices.
+      The children will then have to complete these activities in the given order.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png" />
+        </imageobject>
+        <textobject>
+          <phrase>The sequences overview page providing the list of all existing sequences.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title>Create a sequence</title>
+      <para>
+        Click on the <quote>Create sequence</quote> button on the right
+        and, in the dialog, fill the <quote>Sequence name</quote> and optionally
+        the <quote>Goal</quote>. Select the activity you want to add in the
+        sequence and then which dataset to use. It will first display the datasets
+        created by the teacher, then the ones provided by default in GCompris.
+        Then, click on the <quote>+</quote> button to add it to the sequence.
+        You can add multiple activities/datasets and reorder them in the view.
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png" />
+          </imageobject>
+          <textobject>
+            <phrase>The dialog box to create or update a sequence by entering its name, goal and which activities/datasets to use for sequence.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title>Delete a sequence</title>
+      <para>
+        Select a sequence in the list and click on the <quote>Delete sequence
+        </quote> button on the right. Confirm if you really want to delete the
+        sequence. There is no backup, it will be removed from the database.
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png" />
+          </imageobject>
+          <textobject>
+            <phrase>The dialog box to confirm the deletion of the sequence.</phrase>
+          </textobject>
+        </mediaobject>
       </para>
     </sect2>
   </sect1>
@@ -615,7 +666,7 @@ GCompris is a multi-activity educational software. This documentation is for the
 &gcompris;
 </para>
 <para>
-Program copyright © 2000–2026 Timothée Giet and others
+Program copyright © 2000–2027 Timothée Giet and others
 </para>
 
 <!-- TRANS:CREDIT_FOR_TRANSLATORS -->
