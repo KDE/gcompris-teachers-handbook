@@ -74,13 +74,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->2026-03-11</date>
+>2027-02-18</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -160,6 +160,10 @@ for example 'xx.yy.zz'
       <listitem
 ><para
 >Страница управления наборами данных.</para
+></listitem>
+      <listitem
+><para
+>Страница создания последовательностей упражнений.</para
 ></listitem>
       <listitem
 ><para
@@ -654,6 +658,61 @@ for example 'xx.yy.zz'
       </para>
     </sect2>
   </sect1>
+  <sect1 id="sequence-view">
+    <title
+>Последовательности</title>
+    <para
+>Страница «Последовательности» позволяет создавать последовательности упражнений с определёнными наборами данных и отправлять их на устройства. Затем дети должны будут выполнить эти упражнения в заданном порядке.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Страница обзора последовательностей со списком всех созданных последовательностей.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>Создание последовательности</title>
+      <para
+>Нажмите кнопку <quote
+>Создать последовательность</quote
+> справа и в открывшемся диалоге заполните поле <quote
+>Название последовательности</quote
+> и, при необходимости, поле <quote
+>Цель</quote
+>. Выберите упражнение, которое нужно добавить в последовательность, а затем набор данных для него. Сначала в списке показываются наборы данных, созданные учителем, затем — наборы, входящие в GCompris по умолчанию. После этого нажмите кнопку <quote
+>+</quote
+>, чтобы добавить упражнение в последовательность. Можно добавить несколько упражнений и наборов данных и изменить их порядок в списке. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Диалог создания или изменения последовательности: название, цель, а также упражнения и наборы данных, входящие в последовательность.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>Удаление последовательности</title>
+      <para
+>Выберите последовательность в списке и нажмите кнопку <quote
+>Удалить последовательность</quote
+> справа. Подтвердите удаление последовательности. Резервной копии не создаётся: последовательность будет удалена из базы данных. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Диалог подтверждения удаления последовательности.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
   <sect1 id="charts-view">
     <title
 >Диаграммы</title>
@@ -720,7 +779,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Авторские права на программу © 2000–2026 Timothée Giet и другие </para>
+>Авторские права на программу © 2000–2027 Timothée Giet и другие </para>
 
 <para
 >Перевод на русский — Александр Яворский<email
