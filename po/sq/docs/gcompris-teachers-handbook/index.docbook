@@ -224,12 +224,12 @@ for example 'xx.yy.zz'
       <title
 >Krijoni një grup</title>
       <para
->Click on the <quote
->Add a group</quote
-> button on the bottom left and in the dialog fill the <quote
->Name</quote
-> and optionally the <quote
->Description</quote
+>Klikoni mbi butonin <quote
+>Shtoni një grup</quote
+> poshtë majtas dhe te dialogu plotësoni <quote
+>Emrin</quote
+> dhe, në daçi, <quote
+>Përshkrimin</quote
 >. <mediaobject>
           <imageobject>
             <imagedata fileref="group_add.png"/>

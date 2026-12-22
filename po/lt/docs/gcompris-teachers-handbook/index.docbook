@@ -240,12 +240,12 @@ for example 'xx.yy.zz'
       <title
 >Grupės kūrimas</title>
       <para
->Click on the <quote
->Add a group</quote
-> button on the bottom left and in the dialog fill the <quote
->Name</quote
-> and optionally the <quote
->Description</quote
+>Apatiniame kairiajame kampe spustelėkite mygtuką <quote
+>Pridėti grupę</quote
+> ir atsidariusiame lange užpildykite laukelius <quote
+>Pavadinimas</quote
+> ir <quote
+>Aprašymas</quote
 >. <mediaobject>
           <imageobject>
             <imagedata fileref="group_add.png"/>

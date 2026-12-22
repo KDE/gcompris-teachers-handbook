@@ -224,12 +224,12 @@ for example 'xx.yy.zz'
       <title
 >Krouiñ ur strollad</title>
       <para
->Click on the <quote
->Add a group</quote
-> button on the bottom left and in the dialog fill the <quote
->Name</quote
-> and optionally the <quote
->Description</quote
+>Dav eo klikañ war bouton  <quote
+>Ouzhpennañ ur strollad</quote
+> en traoñ a-zehou ha leuniañ e-barzh ar prenestr an <quote
+>Anv</quote
+> ha - n'eo ket ret - an <quote
+>Deskrivadenn</quote
 >. <mediaobject>
           <imageobject>
             <imagedata fileref="group_add.png"/>

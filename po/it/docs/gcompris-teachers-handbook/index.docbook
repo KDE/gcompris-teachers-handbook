@@ -177,7 +177,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->La schermata principale di GCompris Teachers che mostra il cruscotto e l'interfaccia di accesso.</phrase>
+>main_screen</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -188,7 +188,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->Una vista del menu laterale con l'icona a forma di hamburger utilizzata per espandere o comprimere le etichette.</phrase>
+>Visualizza i risultati come grafici nella pagina.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -203,7 +203,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->Finestra per la creazione di un nuovo account insegnante con nome utente e password e per la scelta delle impostazioni di cifratura del database.</phrase>
+>main_screen_create_db</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -218,7 +218,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->La schermata di gestione in cui un insegnante può visualizzare l'elenco dei gruppi e degli alunni.</phrase>
+>pupils_groups</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -228,7 +228,7 @@ for example 'xx.yy.zz'
       <para
 >Fare clic sul pulsante <quote
 >Aggiungi un gruppo</quote
-> in basso a sinistra e nella finestra inserire il <quote
+> in basso a destra e nella finestra inserire il <quote
 >Nome</quote
 > e, facoltativamente, la <quote
 >Descrizione</quote
@@ -238,7 +238,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->Finestra per aggiungere un nuovo gruppo di alunni inserendone il nome e la descrizione.</phrase>
+>group_add</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -257,7 +257,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->L'interfaccia mostra come appaiono i pulsanti di modifica ed eliminazione quando si passa il mouse sopra il nome di un gruppo.</phrase>
+>group_delete_button</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -270,7 +270,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->Viene visualizzato un messaggio di conferma che chiede all'insegnante se è sicuro di voler eliminare un gruppo.</phrase>
+>Visualizza i risultati come grafici nella pagina.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -287,7 +287,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->La finestra «Aggiungi un alunno» mostra i campi per il nome dell'alunno, la password e la selezione del gruppo.</phrase>
+>Visualizza i risultati come grafici nella pagina.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -302,7 +302,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->Interfaccia di importazione utilizzata per caricare più profili di alunni da un file CSV.</phrase>
+>Visualizza i risultati come grafici nella pagina.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -328,7 +328,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->L'interfaccia mostra i pulsanti utilizzati per assegnare uno specifico alunno a un gruppo classe.</phrase>
+>Visualizza i risultati come grafici nella pagina.</phrase>
           </textobject>
         </mediaobject
 > <mediaobject>
@@ -337,7 +337,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->L'interfaccia mostra come rimuovere un alunno dal gruppo a cui è attualmente assegnato.</phrase>
+>Visualizza i risultati come grafici nella pagina.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -348,7 +348,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->La schermata di gestione degli alunni evidenzia il pulsante di eliminazione per gli account degli alunni.</phrase>
+>Visualizza i risultati come grafici nella pagina.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -366,7 +366,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->Il cruscotto «Connetti dispositivi» mostra lo stato di tutti gli alunni e i gruppi disponibili.</phrase>
+>Visualizza i risultati come grafici nella pagina.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -386,7 +386,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->La pagina delle impostazioni in cui vengono configurati l'ID del server e il numero di porta per la comunicazione di rete.</phrase>
+>impostazioni</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -401,7 +401,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->Sul dispositivo dell'alunno viene visualizzata una finestra di conferma che richiede la connessione al server dell'insegnante.</phrase>
+>gcompris_teacher_config_button</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -412,7 +412,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->La schermata delle impostazioni lato client in cui gli studenti inseriscono l'ID del server e la porta corrispondenti.</phrase>
+>gcompris_teacher_settings</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -435,7 +435,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->Sul dispositivo dell'alunno compare una finestra a comparsa che chiede l'autorizzazione a connettersi al server dell'insegnante.</phrase>
+>gcompris_connect</phrase>
           </textobject>
         </mediaobject>
         <itemizedlist>
@@ -455,7 +455,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->La schermata di selezione dell'accesso sul dispositivo dell'alunno mostra l'elenco dei nomi inviato dall'insegnante.</phrase>
+>gcompris_select_login</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -468,7 +468,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->La finestra per l'inserimento della password sul dispositivo dell'alunno per accedere al suo profilo specifico.</phrase>
+>gcompris_password</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -481,7 +481,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->La barra di navigazione di GCompris mostra un indicatore verde a conferma della connessione al server avvenuta con successo.</phrase>
+>gcompris_connect_ok</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -494,7 +494,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->Il cruscotto dell'insegnante che mostra indicatori di stato con codice colore per i tentativi di accesso riusciti e non riusciti.</phrase>
+>connect_devices_password_correct_incorrect</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -526,7 +526,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->L'elenco delle connessioni mostra colori diversi per gli alunni disconnessi rispetto a quelli che non si sono ancora connessi.</phrase>
+>connect_devices_password_disconnected_not_connected</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -542,7 +542,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->La pagina dei risultati delle attività mostra i filtri per data, gruppo e compiti formativi specifici.</phrase>
+>attività</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -555,7 +555,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->Analisi dettagliata del rendimento degli alunni nell'attività «Sottrazione verticale», con indicazione di errori e successi.</phrase>
+>activities_results</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -572,7 +572,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->La pagina di gestione degli insiemi di dati in cui gli insegnanti creano contenuti personalizzati per diverse attività.</phrase>
+>Insiemi di dati</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -593,7 +593,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->L'editor di attività per l'attività «Lampadine binarie», che consente la personalizzazione dei nomi degli insiemi di dati e dei livelli di difficoltà.</phrase>
+>dataset_create_update</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -606,7 +606,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->Il pannello delle istruzioni fornisce indicazioni su come compilare correttamente i dati relativi alle attività personalizzate.</phrase>
+>dataset_instructions</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -619,7 +619,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->La richiesta di conferma utilizzata per eliminare in modo sicuro un insieme di dati personalizzato dallo strumento per insegnanti.</phrase>
+>dataset_delete</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -632,7 +632,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->L'interfaccia per selezionare quali dispositivi degli alunni collegati devono ricevere un nuovo insieme di dati.</phrase>
+>dataset_send_client</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -648,7 +648,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->Anteprima dell'attività «Domande a risposta multipla» sul dispositivo dell'alunno.</phrase>
+>gcompris_multiple-choice_questions</phrase>
         </textobject>
       </mediaobject>
       </para>
@@ -664,7 +664,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->La pagina di panoramica dei grafici fornisce una visualizzazione grafica dei progressi degli alunni e dei gruppi.</phrase>
+>grafici</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -677,7 +677,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->Una rappresentazione grafica che mostra il tasso di successo e lo storico dei risultati di un determinato alunno.</phrase>
+>charts_view_results_pupil</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -690,7 +690,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->Un grafico che mostra l'andamento generale della classe per una singola attività selezionata.</phrase>
+>charts_view_results_activity</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -705,7 +705,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->La pagina delle impostazioni generali che mostra le informazioni relative alla sessione attuale.</phrase>
+>impostazioni</phrase>
         </textobject>
       </mediaobject>
     </para>
