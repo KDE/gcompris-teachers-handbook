@@ -74,13 +74,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->11/03/2026</date>
+>18/02/2027</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -160,6 +160,10 @@ for example 'xx.yy.zz'
       <listitem
 ><para
 >Página para gerenciar conjuntos de dados.</para
+></listitem>
+      <listitem
+><para
+>Página de criação de sequências de atividades.</para
 ></listitem>
       <listitem
 ><para
@@ -654,6 +658,61 @@ for example 'xx.yy.zz'
       </para>
     </sect2>
   </sect1>
+  <sect1 id="sequence-view">
+    <title
+>Sequências</title>
+    <para
+>A página Sequências permite criar sequências de atividades com conjuntos de dados específicos e enviá-las para os dispositivos. As crianças deverão, então, realizar essas atividades na ordem estabelecida.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>A página de visão geral das sequências, que apresenta a lista de todas as sequências existentes.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>Criar uma sequência</title>
+      <para
+>Clique no botão <quote
+>Criar sequência</quote
+> à direita e, na janela que aparecer, preencha o <quote
+>Nome da sequência</quote
+> e, opcionalmente, o <quote
+>Objetivo</quote
+>. Selecione a atividade que deseja adicionar à sequência e, em seguida, o conjunto de dados a ser utilizado. Serão exibidos primeiro os conjuntos de dados criados pelo professor e, depois, aqueles disponibilizados por padrão no GCompris. Em seguida, clique no botão <quote
+>+</quote
+> para adicioná-la à sequência. Você pode incluir várias atividades/conjuntos de dados e reordená-los na visualização. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>A caixa de diálogo para criar ou atualizar uma sequência, informando seu nome, objetivo e quais atividades/conjuntos de dados devem ser utilizados na sequência.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>Excluir uma sequência</title>
+      <para
+>Selecione uma sequência na lista e clique no botão <quote
+>Excluir sequência</quote
+>, à direita. Confirme se deseja realmente excluir a sequência. Não há backup; ela será removida do banco de dados. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>A caixa de diálogo para confirmar a exclusão da sequência.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
   <sect1 id="charts-view">
     <title
 >Gráficos</title>
@@ -720,7 +779,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Direitos autorais do programa © 2000-2026 Timothée Giet e outros </para>
+>Direitos autorais do programa © 2000-2027 Timothée Giet e outros </para>
 
 <para
 >Tradução de Marcus Gama <email

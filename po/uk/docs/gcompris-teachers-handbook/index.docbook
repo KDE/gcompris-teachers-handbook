@@ -74,13 +74,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->11 березня 2026 року</date>
+>18 лютого 2027 року</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -160,6 +160,10 @@ for example 'xx.yy.zz'
       <listitem
 ><para
 >Сторінка керування наборами даних.</para
+></listitem>
+      <listitem
+><para
+>Сторінка створення послідовності вправ.</para
 ></listitem>
       <listitem
 ><para
@@ -654,6 +658,51 @@ for example 'xx.yy.zz'
       </para>
     </sect2>
   </sect1>
+  <sect1 id="sequence-view">
+    <title
+>Послідовності</title>
+    <para
+>Сторінка «Послідовності» надає змогу створювати послідовності вправ із певними наборами даних і надсилати їх на пристрої. Після цього дітям потрібно буде виконати ці завдання у визначеному порядку<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Сторінка огляду послідовностей, яка містить перелік усіх наявних послідовностей.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>Створення послідовності</title>
+      <para
+>Натисніть кнопку «Створити послідовність» праворуч. У діалоговому вікні введіть назву послідовності, а також, якщо хочете, вкажіть її мету. Виберіть вправу, яку ви хочете додати до послідовності, а потім — набір даних, який слід використовувати. Спочатку буде показано набори даних, створені вчителем, а потім — ті, що доступні у типовому комплекті GCompris. Після цього натисніть кнопку «+», щоб додати вибраний пукнт до послідовності. Ви можете додати кілька вправ або наборів даних, а також змінювати їхній порядок у списку. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Діалогове вікно для створення або оновлення послідовності шляхом введення її назви, мети, а також вибору дій або наборів даних, які слід використовувати в цій послідовності.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>Вилучення послідовності</title>
+      <para
+>Виберіть послідовність у списку та натисніть кнопку «Вилучити послідовність» праворуч. Підтвердьте, що ви справді хочете вилучити цю послідовність. Резервної копії не існує — послідовність буде вилучено з бази даних. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Панель підтвердження вилучення послідовності.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
   <sect1 id="charts-view">
     <title
 >Діаграми</title>
@@ -720,7 +769,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Авторські права на програму належать Timothée Giet та іншим, 2000–2026 </para>
+>Авторські права на програму належать Timothée Giet та іншим, 2000–2027 </para>
 
 <para
 >Переклад українською: Юрій Чорноіван <email

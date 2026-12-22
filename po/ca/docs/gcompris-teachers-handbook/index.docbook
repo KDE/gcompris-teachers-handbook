@@ -60,13 +60,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->11 de març de 2026</date>
+>18 de febrer de 2027</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -146,6 +146,10 @@ for example 'xx.yy.zz'
       <listitem
 ><para
 >Gestionar la pàgina de conjunts de dades.</para
+></listitem>
+      <listitem
+><para
+>Crea seqüències de la pàgina d'activitats.</para
 ></listitem>
       <listitem
 ><para
@@ -590,6 +594,51 @@ for example 'xx.yy.zz'
       </para>
     </sect2>
   </sect1>
+  <sect1 id="sequence-view">
+    <title
+>Seqüències</title>
+    <para
+>La pàgina Seqüències permet crear seqüències d'activitats amb conjunts de dades específics i enviar-les als dispositius. Els infants hauran de completar aquestes activitats en l'ordre indicat.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>La pàgina de resum de les seqüències proporciona la llista de totes les seqüències existents.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>Crea una seqüència</title>
+      <para
+>Feu clic al botó «Crea una seqüència» a la dreta i, en el diàleg, ompliu el «Nom de la seqüència» i, opcionalment, l'«Objectiu». Seleccioneu l'activitat que voleu afegir a la seqüència i després quin conjunt de dades utilitzar. Primer mostrarà els conjunts de dades creats pel professor, després els proporcionats en el GCompris de manera predeterminada. Després, feu clic al botó «+» per a afegir-la a la seqüència. Podeu afegir múltiples activitats/conjunts de dades i reordenar-los a la vista. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>El quadre de diàleg per a crear o actualitzar una seqüència introduint el seu nom, objectiu i quines activitats/conjunts de dades utilitzar a la seqüència.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>Suprimeix una seqüència</title>
+      <para
+>Seleccioneu una seqüència a la llista i feu clic al botó «Suprimeix la seqüència» a la dreta. Confirmeu si realment voleu suprimir la seqüència. No hi ha cap còpia de seguretat, s'eliminarà de la base de dades. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>El quadre de diàleg per a confirmar l'eliminació de la seqüència.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
   <sect1 id="charts-view">
     <title
 >Gràfics</title>
@@ -652,7 +701,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Copyright del programa © 2000–2026 Timothée Giet i altres </para>
+>Copyright del programa © 2000–2027 Timothée Giet i altres </para>
 
 <para
 >Traductor de la documentació: &credits.JosepMa.Ferrer;</para

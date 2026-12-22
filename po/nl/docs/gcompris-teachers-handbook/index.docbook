@@ -60,13 +60,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->2026-03-11</date>
+>2027-02-18</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -146,6 +146,10 @@ for example 'xx.yy.zz'
       <listitem
 ><para
 >Beheren van pagina het gegevenssets.</para
+></listitem>
+      <listitem
+><para
+>Maak pagina met reeksen van activiteiten.</para
 ></listitem>
       <listitem
 ><para
@@ -640,6 +644,61 @@ for example 'xx.yy.zz'
       </para>
     </sect2>
   </sect1>
+  <sect1 id="sequence-view">
+    <title
+>Reeksen</title>
+    <para
+>Op de pagina Reeksen kunnen reeksen activiteiten met specifieke gegevenssets worden aangemaakt en naar de apparaten worden verstuurd. De kinderen moeten deze activiteiten vervolgens in de aangegeven volgorde voltooien.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>De overzichtspagina voor reeksen bevat de lijst van alle bestaande reeksen.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>Reeks aanmaken</title>
+      <para
+>Klik op de knop <quote
+>Reeks aanmaken</quote
+> aan de rechterkant en vul in het dialoogvenster de <quote
+>Naam van de reeks</quote
+> in; optioneel kunt u ook een <quote
+>Doel</quote
+> opgeven. Selecteer de activiteit die u aan de reeks wilt toevoegen en kies vervolgens welke gegevensset u wilt gebruiken. Eerst worden de gegevenssets getoond die door de docent zijn aangemaakt, gevolgd door de gegevenssets die standaard in GCompris aanwezig zijn. Klik daarna op de knop <quote
+>+</quote
+> om de activiteit aan de reeks toe te voegen. U kunt meerdere activiteiten of gegevenssets toevoegen en de volgorde ervan in het overzicht aanpassen. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Het dialoogvenster voor het aanmaken of bijwerken van een reeks door de naam, het doel en de te gebruiken activiteiten/gegevenssets voor de reeks op te geven.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>Een reeks verwijderen</title>
+      <para
+>Selecteer een reeks in de lijst en klik op de knop <quote
+>Reeks verwijderen</quote
+> aan de rechterkant. Bevestig of u de reeks daadwerkelijk wilt verwijderen. Er is geen reservekopie; de reeks wordt uit de database verwijderd. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Het dialoogvenster voor het bevestigen van het verwijderen van de reeks.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
   <sect1 id="charts-view">
     <title
 >Grafieken</title>
@@ -706,7 +765,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Programma copyright © 2000-2026 Timothée Giet en anderen </para>
+>Programma copyright © 2000-2027 Timothée Giet en anderen </para>
 
 &meld.fouten;&vertaling.freek; &underFDL; &underGPL; </chapter>
 
