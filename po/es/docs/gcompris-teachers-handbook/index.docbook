@@ -74,13 +74,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->2026-03-11</date>
+>2027-02-18</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -160,6 +160,10 @@ for example 'xx.yy.zz'
       <listitem
 ><para
 >La página de gestión de conjuntos de datos.</para
+></listitem>
+      <listitem
+><para
+>Página de creación de secuencias de actividades.</para
 ></listitem>
       <listitem
 ><para
@@ -604,6 +608,53 @@ for example 'xx.yy.zz'
       </para>
     </sect2>
   </sect1>
+  <sect1 id="sequence-view">
+    <title
+>Secuencias</title>
+    <para
+>La página de «Secuencias» permite crear secuencias de actividades con conjuntos de datos específicos y enviarlas a los dispositivos. A continuación, los alumnos deberán completar dichas actividades en el orden indicado.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>La página de resumen de secuencias, que ofrece la lista de todas las secuencias existentes.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>Creación de una secuencia</title>
+      <para
+>Pulse el botón «Crear secuencia» de la derecha y, en el diálogo, rellene el «Nombre de la secuencia» y, opcionalmente, el «Objetivo». Seleccione la actividad que quiera añadir a la secuencia y el conjunto de datos que se debe usar. Primero se mostrarán los conjuntos de datos creados por el profesor y luego los que proporciona GCompris de forma predeterminada. A continuación, pulse el botón «+» para añadirlo a la secuencia. Se pueden añadir múltiples actividades y conjuntos de datos y reordenarlos en la vista. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>El diálogo para crear o actualizar una secuencia mediante la introducción de su nombre, su objetivo y las actividades o conjuntos de datos que se usarán en dicha secuencia.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>Borrar una secuencia</title>
+      <para
+>Select a sequence in the list and click on the <quote
+>Delete sequence</quote
+> button on the right. Confirm if you really want to delete the sequence. There is no backup, it will be removed from the database. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>El diálogo para confirmar el borrado de la secuencia.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
   <sect1 id="charts-view">
     <title
 >Gráficos</title>
@@ -666,7 +717,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Copyright del programa © 2000–2026 Timothée Giet y otros </para>
+>Copyright del programa © 2000–2027 Timothée Giet y otros </para>
 
 <para
 >Traducido por Eloy Cuadra<email
