@@ -627,9 +627,7 @@ for example 'xx.yy.zz'
       <title
 >Suprimeix una seqüència</title>
       <para
->Select a sequence in the list and click on the <quote
->Delete sequence</quote
-> button on the right. Confirm if you really want to delete the sequence. There is no backup, it will be removed from the database. <mediaobject>
+>Seleccioneu una seqüència a la llista i feu clic al botó «Suprimeix la seqüència» a la dreta. Confirmeu si realment voleu suprimir la seqüència. No hi ha cap còpia de seguretat, s'eliminarà de la base de dades. <mediaobject>
           <imageobject>
             <imagedata fileref="sequence_delete.png"/>
           </imageobject>
