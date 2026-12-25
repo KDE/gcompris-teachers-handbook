@@ -74,13 +74,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->2026-03-11</date>
+>2027-02-18</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -163,6 +163,10 @@ for example 'xx.yy.zz'
 ></listitem>
       <listitem
 ><para
+>صفحة إنشاء تسلسلات الأنشطة.</para
+></listitem>
+      <listitem
+><para
 >صفحة عرض النتائج كمخططات بيانية.</para
 ></listitem>
       <listitem
@@ -177,7 +181,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->main_screen</phrase>
+>الشاشة الرئيسة لفهمت للمعلمين تظهر لوحة المعلومات وواجهة تسجيل الدخول.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -188,7 +192,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->main_screen_hamburger</phrase>
+>منظر لشريط القوائم الجانبي مع أيقونة الهامبرغر المستخدمة لتوسيع أو طي التسميات.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -203,7 +207,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->main_screen_create_db</phrase>
+>حوار إنشاء حساب معلم جديد باسم مستخدم وكلمة مرور واختيار إعدادات تعمية قاعدة البيانات.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -218,7 +222,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->pupils_groups</phrase>
+>شاشة الإدارة حيث يمكن للمعلم عرض قائمة المجموعات والتلاميذ.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -227,8 +231,8 @@ for example 'xx.yy.zz'
 >إنشاء مجموعة</title>
       <para
 >انقر على زر <quote
->إضافة مجموعة</quote
-> في الأسفل يمينًا، وفي الحوار املأ <quote
+>أضف مجموعة</quote
+> في الأسفل يسارًا، وفي الحوار املأ <quote
 >الاسم</quote
 > واختياريًا <quote
 >الوصف</quote
@@ -238,7 +242,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->group_add</phrase>
+>مربع الحوار لإضافة مجموعة تلاميذ جديدة بإدخال اسمها ووصفها.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -257,7 +261,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->group_delete_button</phrase>
+>الواجهة التي تظهر كيفية ظهور أزرار التعديل والحذف عند المرور فوق اسم مجموعة.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -270,7 +274,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->group_delete_confirmation</phrase>
+>الموجه التأكيدي الذي يسأل المدرس إذا كان متأكدًا من رغبته في حذف مجموعة.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -287,7 +291,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_create</phrase>
+>نافذة 'إضافة تلميذ' التي تظهر حقول اسم التلميذ وكلمة المرور واختيار المجموعة.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -302,7 +306,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_import</phrase>
+>واجهة الاستيراد المستخدمة لرفع تشكيلات تلاميذ متعددة من ملف CSV.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -328,7 +332,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_add_to_group</phrase>
+>الواجهة التي تظهر الأزرار المستخدمة لتعيين تلميذ معين إلى مجموعة صفية.</phrase>
           </textobject>
         </mediaobject
 > <mediaobject>
@@ -337,7 +341,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_remove_from_group</phrase>
+>الواجهة التي تظهر كيفية إزالة تلميذ من مجموعته الحالية.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -348,7 +352,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_delete</phrase>
+>شاشة إدارة التلاميذ التي تبرز زر الحذف لحسابات التلاميذ.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -366,7 +370,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->connect_devices</phrase>
+>لوحة 'توصيل الأجهزة' التي تعرض حالة جميع التلاميذ والمجموعات المتاحة.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -386,7 +390,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->إعدادات</phrase>
+>صفحة الإعدادات حيث يُضبط معرف الخادم ورقم المنفذ للاتصال الشبكي.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -401,7 +405,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->gcompris_teacher_config_button</phrase>
+>حوار تأكيد على جهاز التلميذ يسأل عن الاتصال بخادم المدرس.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -412,7 +416,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->gcompris_teacher_settings</phrase>
+>شاشة الإعدادات من جانب العميل حيث يدخل التلاميذ معرف الخادم والمنفذ المطابقين.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -435,7 +439,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->gcompris_connect</phrase>
+>نافذة منبثقة على جهاز التلميذ تطلب الإذن بالاتصال بخادم المعلّم.</phrase>
           </textobject>
         </mediaobject>
         <itemizedlist>
@@ -455,7 +459,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->gcompris_select_login</phrase>
+>شاشة اختيار اسم الدخول على جهاز التلميذ تعرض قائمة الأسماء التي أرسلها المعلّم.</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -468,7 +472,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->gcompris_password</phrase>
+>حوار إدخال كلمة المرور على جهاز التلميذ لتسجيل الدخول إلى تشكيلتهم الخاصة.</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -481,7 +485,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->gcompris_connect_ok</phrase>
+>شريط التنقل في فهمت يعرض مؤشرًا أخضر لاتصال ناجح بالخادم.</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -494,7 +498,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->connect_devices_password_correct_incorrect</phrase>
+>لوحة بيانات المعلّم تعرض مؤشرات حالة مرمّزة بالألوان لمحاولات تسجيل الدخول الناجحة والفاشلة.</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -526,7 +530,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->connect_devices_password_disconnected_not_connected</phrase>
+>قائمة الاتصال تعرض ألوانًا مختلفة للتلاميذ المفصولين مقابل أولئك الذين لم يتصلوا بعد.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -542,7 +546,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->الأنشطة</phrase>
+>صفحة نتائج الأنشطة تعرض مرشّحات للتاريخ والمجموعة والمهام التعليمية المحددة.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -555,7 +559,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->activities_results</phrase>
+>تفصيل مفصل لأداء التلميذ في نشاط 'الطرح العمودي'، يعرض الأخطاء والنجاحات.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -572,7 +576,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->مجموعات البيانات</phrase>
+>صفحة إدارة مجموعات البيانات حيث ينشئ المعلّمون محتوى مخصصًا لأنشطة مختلفة.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -593,7 +597,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->dataset_create_update</phrase>
+>محرّر النشاط لنشاط 'المصابيح الثنائية'، يسمح بتخصيص أسماء مجموعات البيانات ومستويات الصعوبة.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -606,7 +610,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->dataset_instructions</phrase>
+>لوحة التعليمات التي توفّر إرشادات حول كيفية ملء بيانات النشاط المخصص بشكل صحيح.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -619,7 +623,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->dataset_delete</phrase>
+>موجه التأكيد المستخدم لحذف مجموعة بيانات مخصصة بأمان من أداة المعلم.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -632,7 +636,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->dataset_send_client</phrase>
+>واجهة اختيار أجهزة التلاميذ المتصلة التي ينبغي أن تتلقى مجموعة بيانات جديدة.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -648,9 +652,64 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->gcompris_multiple-choice_questions</phrase>
+>معاينة نشاط 'أسئلة الاختيار من متعدد' على جهاز التلميذ.</phrase>
         </textobject>
       </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
+  <sect1 id="sequence-view">
+    <title
+>التسلسلات</title>
+    <para
+>تتيح صفحة التسلسلات إنشاء تسلسلات من الأنشطة بمجموعات بيانات محددة وإرسالها إلى الأجهزة. بعد ذلك سيتعين على الأطفال إكمال هذه الأنشطة بالترتيب المحدد.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>صفحة نظرة عامة على التسلسلات التي تعرض قائمة بجميع التسلسلات الموجودة.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>أنشئ تسلسل</title>
+      <para
+>انقر على زر <quote
+>أنشئ تسلسل</quote
+> على اليمين، وفي مربع الحوار املأ <quote
+>اسم التسلسل</quote
+> واختياريًا <quote
+>الهدف</quote
+>. اختر النشاط الذي تريد إضافته إلى التسلسل ثم مجموعة البيانات التي تريد استخدامها. ستعرض أولًا مجموعات البيانات التي أنشأها المعلم، ثم تلك الموفرة مبدئيًا في فهمت. بعد ذلك، انقر على زر <quote
+>+</quote
+> لإضافته إلى التسلسل. يمكنك إضافة أنشطة/مجموعات بيانات متعددة وإعادة ترتيبها في العرض. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>مربع الحوار لإنشاء تسلسل أو تحديثه بإدخال اسمه وهدفه والأنشطة/مجموعات البيانات التي ستُستخدم في التسلسل.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>احذف تسلسل</title>
+      <para
+>اختر تسلسلًا من القائمة وانقر على زر <quote
+>حذف تسلسل</quote
+> على اليمين. أكّد إن كنت تريد حقًا حذف التسلسل. لا توجد نسخة احتياطية، وسيُزال من قاعدة البيانات. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>مربع الحوار لتأكيد حذف التسلسل.</phrase>
+          </textobject>
+        </mediaobject>
       </para>
     </sect2>
   </sect1>
@@ -664,7 +723,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->رسوم بيانية</phrase>
+>صفحة نظرة عامة على الرسوم البيانية توفر تصورًا بيانيًا لتقدم التلاميذ والمجموعات.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -677,7 +736,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->charts_view_results_pupil</phrase>
+>عرض بياني يظهر معدل النجاح والتاريخ لتلميذ معين.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -690,7 +749,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->charts_view_results_activity</phrase>
+>رسم بياني يعرض أداء الصف الكلي لنشاط واحد محدد.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -705,7 +764,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->إعدادات</phrase>
+>صفحة الإعدادات العامة تظهر معلومات حول الجلسة الحالية.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -720,7 +779,7 @@ for example 'xx.yy.zz'
 <para
 >فهمت </para>
 <para
->حقوق البرنامج © 2000–2026 Timothée Giet وآخرين </para>
+>حقوق نشر البرنامج © 2000–2027 Timothée Giet وآخرون </para>
 
 <para
 >الترجمة: زايد السعيدي <email
