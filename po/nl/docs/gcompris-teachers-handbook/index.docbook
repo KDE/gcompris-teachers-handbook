@@ -686,7 +686,7 @@ for example 'xx.yy.zz'
 >Een reeks verwijderen</title>
       <para
 >Selecteer een reeks in de lijst en klik op de knop <quote
->Reeks verwijderen</quote
+>Reeks verwijderen </quote
 > aan de rechterkant. Bevestig of u de reeks daadwerkelijk wilt verwijderen. Er is geen reservekopie; de reeks wordt uit de database verwijderd. <mediaobject>
           <imageobject>
             <imagedata fileref="sequence_delete.png"/>

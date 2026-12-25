@@ -74,13 +74,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->2026-03-11</date>
+>2027-02-18</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -160,6 +160,10 @@ for example 'xx.yy.zz'
       <listitem
 ><para
 >صفحة إدارة مجموعات البيانات.</para
+></listitem>
+      <listitem
+><para
+>صفحة إنشاء تسلسلات الأنشطة.</para
 ></listitem>
       <listitem
 ><para
@@ -654,6 +658,61 @@ for example 'xx.yy.zz'
       </para>
     </sect2>
   </sect1>
+  <sect1 id="sequence-view">
+    <title
+>التسلسلات</title>
+    <para
+>تتيح صفحة التسلسلات إنشاء تسلسلات من الأنشطة بمجموعات بيانات محددة وإرسالها إلى الأجهزة. بعد ذلك سيتعين على الأطفال إكمال هذه الأنشطة بالترتيب المحدد.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>صفحة نظرة عامة على التسلسلات التي تعرض قائمة بجميع التسلسلات الموجودة.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>أنشئ تسلسل</title>
+      <para
+>انقر على زر <quote
+>أنشئ تسلسل</quote
+> على اليمين، وفي مربع الحوار املأ <quote
+>اسم التسلسل</quote
+> واختياريًا <quote
+>الهدف</quote
+>. اختر النشاط الذي تريد إضافته إلى التسلسل ثم مجموعة البيانات التي تريد استخدامها. ستعرض أولًا مجموعات البيانات التي أنشأها المعلم، ثم تلك الموفرة مبدئيًا في فهمت. بعد ذلك، انقر على زر <quote
+>+</quote
+> لإضافته إلى التسلسل. يمكنك إضافة أنشطة/مجموعات بيانات متعددة وإعادة ترتيبها في العرض. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>مربع الحوار لإنشاء تسلسل أو تحديثه بإدخال اسمه وهدفه والأنشطة/مجموعات البيانات التي ستُستخدم في التسلسل.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>احذف تسلسل</title>
+      <para
+>اختر تسلسلًا من القائمة وانقر على زر <quote
+>حذف تسلسل</quote
+> على اليمين. أكّد إن كنت تريد حقًا حذف التسلسل. لا توجد نسخة احتياطية، وسيُزال من قاعدة البيانات. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>مربع الحوار لتأكيد حذف التسلسل.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
   <sect1 id="charts-view">
     <title
 >رسوم بيانية</title>
@@ -720,7 +779,7 @@ for example 'xx.yy.zz'
 <para
 >فهمت </para>
 <para
->حقوق البرنامج © 2000–2026 Timothée Giet وآخرين </para>
+>حقوق نشر البرنامج © 2000–2027 Timothée Giet وآخرون </para>
 
 <para
 >الترجمة: زايد السعيدي <email
