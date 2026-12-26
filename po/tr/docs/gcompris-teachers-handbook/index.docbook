@@ -21,7 +21,7 @@
 
 <bookinfo>
 <title
->GCompris Öğretmenler Yönetim El Kitabı</title>
+>GCompris-Teachers Yönetim El Kitabı</title>
 
 <authorgroup>
 <author>
@@ -74,13 +74,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->2026‒03‒11</date>
+>2027‒02‒18</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -160,6 +160,10 @@ for example 'xx.yy.zz'
       <listitem
 ><para
 >Veri kümelerini yönetim sayfası</para
+></listitem>
+      <listitem
+><para
+>Etkinlikler sayfası silsileleri oluşturun.</para
 ></listitem>
       <listitem
 ><para
@@ -602,6 +606,61 @@ for example 'xx.yy.zz'
       </para>
     </sect2>
   </sect1>
+  <sect1 id="sequence-view">
+    <title
+>Silsileler</title>
+    <para
+>Silsileler sayfası, belirli veri kümeleriyle etkinlik dizileri oluşturmaya ve bunları aygıtlara göndermeye olanak tanır. Daha sonra çocukların bu etkinlikleri verilen sıraya göre tamamlamaları gerekecektir.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Var olan tüm dizilerin listesini sağlayan silsilelere genel bakış sayfası.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>Silsile oluştur</title>
+      <para
+>Sağdaki <quote
+>Silsile oluştur</quote
+> düğmesine tıklayın ve iletişim kutusunda <quote
+>Silsile adını</quote
+> ve isteğe bağlı olarak <quote
+>Hedef</quote
+>’i doldurun. Sıraya eklemek istediğiniz etkinliği ve ardından hangi veri kümesinin kullanılacağını seçin. Önce öğretmen tarafından oluşturulan veri kümelerini, ardından GCompris’te varsayılan olarak sağlanan veri kümelerini görüntüler. Daha sonra diziye eklemek için <quote
+>+</quote
+> düğmesine tıklayın. Birden fazla etkinlik/veri kümesi ekleyebilir ve bunları görünümde yeniden sıralayabilirsiniz. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Adını, hedefini ve silsile için hangi etkinliklerin/veri kümelerinin kullanılacağını girerek bir silsile oluşturmak veya güncellemek için kullanılan iletişim kutusu.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>Bir silsileyi sil</title>
+      <para
+>Listeden bir silsile seçin ve sağdaki <quote
+>Silsileyi sil</quote
+> düğmesine tıklayın. Silsileyi gerçekten silmek isteyip istemediğinizi onaylayın. Yedekleme yoktur, veri tabanından kaldırılacaktır. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Silsilenin silinmesini onaylayan iletişim kutusu.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
   <sect1 id="charts-view">
     <title
 >Çizelgeler</title>
@@ -664,7 +723,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Program telif hakkı © 2000–2026 Timothée Giet ve diğerleri </para>
+>Program telif hakkı © 2000–2027 Timothée Giet ve diğerleri </para>
 
 <para
 >Çeviri: Emir SARI<email
