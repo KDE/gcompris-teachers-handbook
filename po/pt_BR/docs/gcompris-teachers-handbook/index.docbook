@@ -74,13 +74,13 @@ Don't forget to include this last date.
 Please respect the format of the date (YYYY-MM-DD),it is used by scripts.
 -->
 <date
->11/03/2026</date>
+>18/02/2027</date>
 
 <!--version information of the application and kde this documentation is valid for.
 for example 'xx.yy.zz'
 -->
 <releaseinfo
->26.1</releaseinfo>
+>27.0</releaseinfo>
 
 <!-- Abstract about this handbook -->
 
@@ -163,6 +163,10 @@ for example 'xx.yy.zz'
 ></listitem>
       <listitem
 ><para
+>Página de criação de sequências de atividades.</para
+></listitem>
+      <listitem
+><para
 >Página para exibir resultados como gráficos.</para
 ></listitem>
       <listitem
@@ -177,7 +181,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->main_screen</phrase>
+>A tela principal do GCompris para Professores, mostrando o painel de controle e a interface de login.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -188,7 +192,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->main_screen_hamburger</phrase>
+>Uma visão do menu lateral com o ícone de hambúrguer usado para expandir ou recolher os rótulos.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -203,7 +207,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->main_screen_create_db</phrase>
+>A caixa de diálogo para criar uma nova conta de professor com nome de usuário e senha e escolher as configurações de criptografia do banco de dados.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -218,7 +222,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->pupils_groups</phrase>
+>A tela de gerenciamento onde o professor pode visualizar a lista de grupos e alunos.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -228,7 +232,7 @@ for example 'xx.yy.zz'
       <para
 >Clique no botão <quote
 >Adicionar um grupo</quote
-> no canto inferior direito e na caixa de diálogo preencha o <quote
+> no canto inferior esquerdo e na caixa de diálogo preencha o <quote
 >Nome</quote
 > e, opcionalmente, a <quote
 >Descrição</quote
@@ -238,7 +242,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->group_add</phrase>
+>A caixa de diálogo permite adicionar um novo grupo de alunos, inserindo seu nome e descrição.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -257,7 +261,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->group_delete_button</phrase>
+>A interface mostra como os botões de editar e excluir aparecem ao passar o cursor sobre o nome de um grupo.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -270,7 +274,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->group_delete_confirmation</phrase>
+>A mensagem de confirmação pergunta ao professor se ele tem certeza de que deseja excluir um grupo.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -287,7 +291,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_create</phrase>
+>A janela 'Adicionar um aluno' mostra os campos para nome do aluno, senha e seleção do grupo.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -302,7 +306,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_import</phrase>
+>Interface de importação utilizada para carregar múltiplos perfis de alunos a partir de um arquivo CSV.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -328,7 +332,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_add_to_group</phrase>
+>A interface que mostra os botões usados ​​para atribuir um aluno específico a um grupo de sala de aula.</phrase>
           </textobject>
         </mediaobject
 > <mediaobject>
@@ -337,7 +341,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_remove_from_group</phrase>
+>A interface que mostra como remover um aluno do grupo ao qual ele está atualmente atribuído.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -348,7 +352,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->pupil_delete</phrase>
+>A tela de gerenciamento de alunos destacando o botão de exclusão para contas de alunos.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -366,7 +370,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->connect_devices</phrase>
+>O painel 'Dispositivos conectados' exibe o status de todos os alunos e grupos disponíveis.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -386,7 +390,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->settings</phrase>
+>A página de configurações onde o ID do servidor e o número da porta são configurados para comunicação em rede.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -401,7 +405,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->gcompris_teacher_config_button</phrase>
+>Uma caixa de diálogo de confirmação no dispositivo do aluno solicitando a conexão com o servidor do professor.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -412,7 +416,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->gcompris_teacher_settings</phrase>
+>A tela de configurações do lado do cliente, onde os alunos inserem o ID do servidor e a porta correspondentes.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -435,7 +439,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->gcompris_connect</phrase>
+>Uma janela pop-up aparece no dispositivo do aluno solicitando permissão para conectar-se ao servidor do professor.</phrase>
           </textobject>
         </mediaobject>
         <itemizedlist>
@@ -455,7 +459,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->gcompris_select_login</phrase>
+>A tela de seleção de login no dispositivo do aluno mostra a lista de nomes enviada pelo professor.</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -468,7 +472,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->gcompris_password</phrase>
+>A caixa de diálogo para inserir a senha no dispositivo do aluno para fazer login em seu perfil específico.</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -481,7 +485,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->gcompris_connect_ok</phrase>
+>A barra de navegação do GCompris exibe um indicador verde de conexão bem-sucedida com o servidor.</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -494,7 +498,7 @@ for example 'xx.yy.zz'
                 </imageobject>
                 <textobject>
                   <phrase
->connect_devices_password_correct_incorrect</phrase>
+>O painel de controle do professor exibindo indicadores de status codificados por cores para tentativas de login bem-sucedidas e malsucedidas.</phrase>
                 </textobject>
               </mediaobject>
           </para
@@ -526,7 +530,7 @@ for example 'xx.yy.zz'
           </imageobject>
           <textobject>
             <phrase
->connect_devices_password_disconnected_not_connected</phrase>
+>A lista de conexões exibe cores diferentes para alunos desconectados em comparação com aqueles que ainda não se conectaram.</phrase>
           </textobject>
         </mediaobject>
       </para>
@@ -542,7 +546,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->activities</phrase>
+>A página de resultados das atividades mostra filtros por data, grupo e tarefas educacionais específicas.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -555,7 +559,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->activities_results</phrase>
+>Uma análise detalhada do desempenho dos alunos na atividade de 'subtração vertical', mostrando erros e acertos.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -572,7 +576,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->datasets</phrase>
+>A página de gerenciamento de conjuntos de dados onde os professores criam conteúdo personalizado para diversas atividades.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -593,7 +597,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->dataset_create_update</phrase>
+>O editor de atividades para a atividade 'Lâmpadas binárias', permitindo a personalização dos nomes dos conjuntos de dados e dos níveis de dificuldade.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -606,7 +610,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->dataset_instructions</phrase>
+>O painel de instruções fornece orientações sobre como preencher corretamente os dados de atividade personalizados.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -619,7 +623,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->dataset_delete</phrase>
+>A mensagem de confirmação usada para excluir com segurança um conjunto de dados personalizado da ferramenta para professores.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -632,7 +636,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->dataset_send_client</phrase>
+>A interface para selecionar quais dispositivos de monitoramento de alunos conectados devem receber um novo conjunto de dados.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -648,9 +652,64 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->gcompris_multiple-choice_questions</phrase>
+>Pré-visualização da atividade 'Questões de múltipla escolha' no dispositivo do aluno.</phrase>
         </textobject>
       </mediaobject>
+      </para>
+    </sect2>
+  </sect1>
+  <sect1 id="sequence-view">
+    <title
+>Sequências</title>
+    <para
+>A página Sequências permite criar sequências de atividades com conjuntos de dados específicos e enviá-las para os dispositivos. As crianças deverão, então, realizar essas atividades na ordem estabelecida.<mediaobject>
+        <imageobject>
+          <imagedata fileref="sequence_overview.png"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>A página de visão geral das sequências, que apresenta a lista de todas as sequências existentes.</phrase>
+        </textobject>
+      </mediaobject>
+    </para>
+    <sect2 id="create-a-sequence">
+      <title
+>Criar uma sequência</title>
+      <para
+>Clique no botão <quote
+>Criar sequência</quote
+> à direita e, na janela que aparecer, preencha o <quote
+>Nome da sequência</quote
+> e, opcionalmente, o <quote
+>Objetivo</quote
+>. Selecione a atividade que deseja adicionar à sequência e, em seguida, o conjunto de dados a ser utilizado. Serão exibidos primeiro os conjuntos de dados criados pelo professor e, depois, aqueles disponibilizados por padrão no GCompris. Em seguida, clique no botão <quote
+>+</quote
+> para adicioná-la à sequência. Você pode incluir várias atividades/conjuntos de dados e reordená-los na visualização. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_create_update.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>A caixa de diálogo para criar ou atualizar uma sequência, informando seu nome, objetivo e quais atividades/conjuntos de dados devem ser utilizados na sequência.</phrase>
+          </textobject>
+        </mediaobject>
+      </para>
+    </sect2>
+    <sect2 id="delete-a-sequence">
+      <title
+>Excluir uma sequência</title>
+      <para
+>Selecione uma sequência na lista e clique no botão <quote
+>Excluir sequência</quote
+>, à direita. Confirme se deseja realmente excluir a sequência. Não há backup; ela será removida do banco de dados.. <mediaobject>
+          <imageobject>
+            <imagedata fileref="sequence_delete.png"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>A caixa de diálogo para confirmar a exclusão da sequência.</phrase>
+          </textobject>
+        </mediaobject>
       </para>
     </sect2>
   </sect1>
@@ -664,7 +723,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->charts</phrase>
+>A página de visão geral dos gráficos fornece uma visualização gráfica do progresso dos alunos e dos grupos.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -677,7 +736,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->charts_view_results_pupil</phrase>
+>Uma representação gráfica que mostra a taxa de sucesso e o histórico de um aluno específico.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -690,7 +749,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->charts_view_results_activity</phrase>
+>Um gráfico que exibe o desempenho geral da turma para uma única atividade selecionada.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -705,7 +764,7 @@ for example 'xx.yy.zz'
         </imageobject>
         <textobject>
           <phrase
->settings</phrase>
+>A página de configurações gerais exibe informações sobre a sessão atual.</phrase>
         </textobject>
       </mediaobject>
     </para>
@@ -720,7 +779,7 @@ for example 'xx.yy.zz'
 <para
 >&gcompris; </para>
 <para
->Direitos autorais do programa © 2000-2026 Timothée Giet e outros </para>
+>Direitos autorais do programa © 2000-2027 Timothée Giet e outros </para>
 
 <para
 >Tradução de Marcus Gama <email
